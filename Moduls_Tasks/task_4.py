@@ -1,3 +1,5 @@
+#String Coding Challenge
+
 #  Reverse a string without using built-in methods.
 
 a=(input("Please Enter a String :")) #input a string
@@ -5,11 +7,11 @@ reverse="" #Store Reverse value
 for char in a:
     reverse=char+reverse
     
-print(reverse)
+print("Reverse of String :",reverse)
 
 # # #slicing use Reverse
 b=input("Enter a String : ")
-print(b[::-1])
+print("Reverse using slicing",b[::-1])
 
 # # TASK 2: Count the number of vowels in a string.
 sample=input("Please input a String :")
@@ -43,15 +45,15 @@ else:
 
 
 # TASK 4: Remove all spaces from a string. Input: "Python is fun"
-n=input("Enter a string")
+n=input("Enter a string :")
 s=n.replace(" ","")
-print(s)
+print("After Remove Space",s)
 
         
 #  TASK 5: Swap the case of each character.
 a="PyThOn"
 z=(a.swapcase())
-print(z)
+print("After Swap",z)
 
 # TASK 6: Replace all vowels with a *.
 d="hello"
@@ -65,7 +67,7 @@ print(m)
 
 
 # TASK 7: Reverse each word in a sentence.
-r=input("Enter a Sentance")
+r=input("Enter a Sentance :")
 words=r.split()
 reverse=""
 for word in words:
