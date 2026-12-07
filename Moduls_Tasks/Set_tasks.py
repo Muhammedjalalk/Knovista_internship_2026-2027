@@ -30,6 +30,8 @@ data_d=new_data.intersection(data_3)
 print(data_d)
 
 
+
+
 #without using building fuctions
 
 a={4,10,34,12,60,36}
@@ -51,7 +53,7 @@ for num in set_1:
         new_set.add(num)
 print(new_set)
 
-#  Remove Duplicates from List using Set
+#Task3: Remove Duplicates from List using Set
 nums = [1, 2, 2, 3, 4, 4]
 duplicate=set()
 for num in nums:
@@ -59,7 +61,7 @@ for num in nums:
         duplicate.add(num)
 print("After Remove Duplicate",duplicate)
 
-
+# TASK4: Count Unique Elements
 #data = [1, 2, 2, 3, 3, 3, 4]
 data = [1, 2, 2, 3, 3, 3, 4]
 unique=set()
