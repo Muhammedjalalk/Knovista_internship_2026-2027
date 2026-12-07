@@ -5,8 +5,18 @@ t1=list(tuple_1)
 t1[3]=100
 new_tuple=tuple(t1)
 print(new_tuple)
+tuple_1=(12,3,4,67,23,12)
 
-
+#without using building fuctions
+tuple_1=(12,3,4,67,23,12)
+new_tuple=()
+for index,num in enumerate(tuple_1):
+    if index==3:
+        new_tuple=new_tuple+(100,)
+    else:
+        new_tuple=new_tuple+(num,)
+print("After new Tuple :",new_tuple)
+    
 # TASK 2: Write a python program to find the pairs with the given sum .
 # numbers = (1, 3, 5, 2, 4, 6)
 # target = 7
