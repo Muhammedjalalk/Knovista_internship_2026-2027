@@ -57,4 +57,28 @@ print(pi)
 
 
 
+#Today self-practice_2
+#Employee Salary Analyzer
+employees={"Arun":25000,"Rahul":18000,"Anu":35000,"John":15000,"Priya":30000,"Ali":22000}
+
+lowest_salary=None
+lowest_emp
+total=float("-nf")
+
+for names,salary in employees.items():
+    
+    print(f'Employee {names} : {salary}')
+
+    if salary>25000:
+        print(f"employee {names}:{salary}")
+
+
+    if salary<20000:
+        print(f"employee {names}:{salary}")
+
+
+    if lowest_salary is None and salary>lowest_salary:
+
+
+
 
