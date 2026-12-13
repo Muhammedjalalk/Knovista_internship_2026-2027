@@ -17,3 +17,7 @@ print("Multiple tuple two times",my_tuple*2)
 #print max and min
 print("Print max number",max(s1))
 print("print min number",min(s1))
+
+
+colors=("red","green","blue")
+print(colors)
