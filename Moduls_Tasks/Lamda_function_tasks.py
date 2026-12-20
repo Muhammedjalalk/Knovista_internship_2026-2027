@@ -8,7 +8,7 @@ print("Odd number from above list",odd)
 
 # # TASK 2: Write a Python program to find if a given string starts with a given character
 # # using Lambda.
-word=input("Please Enter a word")
+word=input("Please Enter a word :")
 character=input("Enter a Character")
 check=lambda word,character:word.startswith(character)
 result=check(word,character)
